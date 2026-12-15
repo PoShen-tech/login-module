@@ -26,6 +26,7 @@ $settings['urls'] = ($settings['urls'] ?? []) + [
     'verify_email' => 'http://localhost:8080/verify-email',
     'reset_password' => 'http://localhost:8080/reset',
 ];
+$settings['redirect'] = ($settings['redirect'] ?? []) + ['default' => '/dashboard'];
 $config = new Config($settings);
 
 $pdo = new PDO('sqlite:' . $dataDir . '/app.sqlite');
