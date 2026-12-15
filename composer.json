@@ -1,0 +1,23 @@
+{
+    "name": "poshen-tech/login-module",
+    "description": "Universal PHP login module: password, Google, Apple, email/SMS OTP, TOTP MFA.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.5",
+        "ext-openssl": "*",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": { "PoShen\\Login\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "PoShen\\Login\\Tests\\": "tests/" }
+    },
+    "scripts": { "test": "phpunit" }
+}

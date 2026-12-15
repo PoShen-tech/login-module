@@ -1,0 +1,5 @@
+/vendor/
+/examples/data/*
+!/examples/data/.gitkeep
+.phpunit.result.cache
+composer.lock
